@@ -1,6 +1,7 @@
 #ifndef LIST_H
 #define LIST_H
 
+// NxM matrix of integers
 typedef struct {
 	int rows;
 	int cols;
@@ -9,6 +10,7 @@ typedef struct {
 
 void resizeIMat2(IMat2 *MAT, int rows, int cols);
 
+// NxM matrix of floats
 typedef struct {
 	int rows;
 	int cols;
